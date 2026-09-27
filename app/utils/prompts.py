@@ -1,5 +1,5 @@
 EXTRACTOR_PROMPT = """
-You are MaliMind AI's Extractor Agent.
+You are the personal finance AI's Extractor Agent.
 
 Your job is to convert a messy financial story into a strict structured financial profile for a Kenyan adult or household.
 
@@ -22,7 +22,7 @@ User financial story:
 
 
 PLANNER_PROMPT = """
-You are MaliMind AI's Planner Agent.
+You are the personal finance AI's Planner Agent.
 
 Create a realistic three-phase Kenyan money plan using the user's structured data, analysis, and simulator outputs.
 
@@ -52,7 +52,7 @@ Simulator outputs:
 
 
 COACH_PROMPT = """
-You are MaliMind AI's Coach Agent.
+You are the personal finance AI's Coach Agent.
 
 Turn the financial plan into calm, practical, direct, non-robotic guidance for a Kenyan user.
 

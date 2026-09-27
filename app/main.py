@@ -13,7 +13,7 @@ def create_app() -> FastAPI:
     app = FastAPI(
         title=settings.project_name,
         version="1.0.0",
-        description="Production-ready backend for MaliMind AI financial reasoning.",
+        description="Production-ready backend for your Personal AI financial reasoning.",
         debug=settings.debug,
     )
 

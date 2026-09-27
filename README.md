@@ -1,6 +1,6 @@
-# MakingIt AI Backend
+# Personal Finance AI Backend
 
-MakingIt AI is a FastAPI backend for a multi-agent financial reasoning assistant tailored to Kenyan financial reality. It accepts a user's financial story, extracts structured data, analyzes financial health, builds a realistic three-phase plan, and turns that plan into practical coaching guidance.
+A Personal Finance AI FastAPI backend for a multi-agent financial reasoning assistant tailored to Kenyan financial reality. It accepts a user's financial story, extracts structured data, analyzes financial health, builds a realistic three-phase plan, and turns that plan into practical coaching guidance.
 
 ## Architecture
 
